@@ -1,4 +1,6 @@
- 
+When pushing data from Grasshopper to Excel the following process can be used. 
+
+
 ![image](https://github.com/BHoM/Excel_Toolkit/assets/143594852/b8a183a1-fbe3-43cf-a2e5-790d61b8bcc3)
 
 From left to right:
