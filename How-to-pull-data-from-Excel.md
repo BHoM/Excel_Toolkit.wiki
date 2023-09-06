@@ -2,6 +2,7 @@ When pulling data from an Excel sheet the following process can be applied:
 ![image](https://github.com/BHoM/Excel_Toolkit/assets/143594852/66fda39e-8674-4540-b181-37eb6fac02b7)
 
 From left to right:
+
 A component called “BH.oM.Adapter.FileSettings.FileSettings() {String FileName, String Directory, String Name}” when searching with ctrl + shift + b. To this component you connect a panel with the name of the excel file and a panel with the directory to where said file is saved. 
 
 Next step is creating an Excel adapter. Do this by using the "CreateAdapter" component found in the BHoM tab. Right click on the adapter and in the search box type “excel” and choose the alternative that comes up. 
