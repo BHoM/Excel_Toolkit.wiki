@@ -18,5 +18,3 @@ Notes:
 The data is pulled from Excel row by row.
 
 When doing changes in the Excel sheet, save the file and toggle the BooleanToggle to update in Grasshopper. 
-
-There are two options when using CellContentsRequest. One as described above where the range has an input as a String and another which has an input as a CellRange. For the second option if the range is left empty then the entire sheet starting from A1 is pulled. 
